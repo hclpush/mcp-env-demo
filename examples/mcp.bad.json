@@ -1,11 +1,11 @@
 {
   "mcpServers": {
-    "recipe-book": {
-      "command": "node",
-      "args": ["server.mjs"],
+    "client-onboarding": {
+      "command": "python3",
+      "args": ["server.py"],
       "env": {
-        "KITCHEN_KEY": "fake-REAL-LOOKING-KEY-9999",
-        "COOK_NAME": "shin"
+        "CRM_API_KEY": "fake-REAL-LOOKING-KEY-9999",
+        "STAFF_NAME": "shin"
       }
     }
   }
