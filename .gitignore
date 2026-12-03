@@ -1,0 +1,4 @@
+# personal approvals and local settings never go in the shared repo
+.claude/
+.env
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "recipe-book": {
+      "command": "node",
+      "args": ["server.mjs"],
+      "env": {
+        "KITCHEN_KEY": "${RECIPE_TOKEN}",
+        "COOK_NAME": "${COOK_NAME:-guest}"
+      }
+    }
+  }
+}
