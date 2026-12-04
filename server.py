@@ -13,7 +13,6 @@ CLIENTS = {
     "bluebird bakery": {
         "name": "Bluebird Bakery",
         "steps": [
-            ("Welcome email sent", True),
             ("Contract signed", True),
             ("Kick-off call booked", True),
             ("Billing details received", False),
