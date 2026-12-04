@@ -22,6 +22,7 @@ client, and what happens next?" without anyone opening the CRM.
 |---|---|
 | `.mcp.json` | The shared team config. Holds variable **names** only |
 | `server.py` | The fake server and its made-up client records |
+| `.env.example` | A template for your own `.env`. Safe to commit: it holds a fake placeholder |
 | `examples/mcp.bad.json` | What **not** to do: a key typed straight into the config |
 
 ## Try it
@@ -41,6 +42,35 @@ Approve the `client-onboarding` server when asked, then type:
 ```text
 Use the client-onboarding get_onboarding_status tool for Bluebird Bakery and show me exactly what it returns.
 ```
+
+## Or keep the value in a `.env` file
+
+Claude Code doesn't load `.env` by itself to fill in `${ONBOARDING_TOKEN}`. Load it into
+your terminal first (Mac or Linux).
+
+Copy the template, then put your own fake key in `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Load it into this terminal tab:
+
+```bash
+set -a; source .env; set +a
+```
+
+Check it, then start Claude Code in the same tab:
+
+```bash
+printenv ONBOARDING_TOKEN
+```
+
+```bash
+claude
+```
+
+`.env` is in `.gitignore`. `.mcp.json` doesn't change: it still asks for `${ONBOARDING_TOKEN}`.
 
 ## The two forms
 
